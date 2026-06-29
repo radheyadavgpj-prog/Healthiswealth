@@ -1,0 +1,6 @@
+{
+  "name": "Wealthis Health",
+  "description": "A modern bilingual Android healthcare application with phone OTP login, patient registration, manual UPI audits, and locked clinical AI diagnostic tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
